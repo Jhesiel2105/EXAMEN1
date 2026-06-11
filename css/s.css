@@ -1,0 +1,13 @@
+body{
+    background-color: aqua;
+}
+.container{
+    background-color: dodgerblue;
+}
+.container2{
+    background-color: greenyellow;
+}
+img{
+    height: 200px;
+    width: 200px;
+}
